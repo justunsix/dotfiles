@@ -28,7 +28,7 @@
 
     # Information Management
     ## Library and Bibliography management
-    zotero
+    # zotero
 
     ## Video upscale
     video2x
