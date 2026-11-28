@@ -137,7 +137,16 @@
           pkgs = nixpkgs-unstable.legacyPackages.x86_64-linux; # replace x86_64-linux with host's architecture
           extraSpecialArgs = {
             inherit inputs;
-            pkgs-stable = nixpkgs.legacyPackages.x86_64-linux;
+            pkgs-stable = import nixpkgs {
+              # Temporary workaround to allow Zotero install
+              config = {
+                allowUnfree = true;
+                permittedInsecurePackages = [
+                  "firefox-esr-140-bin-unwrapped-140.17.0esr"
+                ];
+              };
+              system = "x86_64-linux";
+            };
           };
           modules = [
             # > home-manager configuration <
