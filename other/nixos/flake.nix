@@ -2,11 +2,12 @@
   description = "NixOS Configuration Using Flakes";
 
   inputs = {
+    # Channel branches: https://wiki.nixos.org/wiki/Channel_branches
     # Nixpkgs
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
+    nixpkgs.url = "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst";
     # You can access packages and modules from different nixpkgs revs
     # at the same time. Here's an working example:
-    nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
+    nixpkgs-unstable.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
     # Also see the 'unstable-packages' overlay at 'overlays/default.nix'.
 
     nixos-hardware = {
@@ -76,14 +77,14 @@
           specialArgs = { inherit inputs; };
           modules = [
             ./hosts/nixosbtw/configuration.nix
-            "${inputs.nixpkgs-unstable}/nixos/modules/services/networking/portmaster.nix"
+            #"${inputs.nixpkgs-unstable}/nixos/modules/services/networking/portmaster.nix"
           ];
         };
         nixosmis = nixpkgs.lib.nixosSystem {
           specialArgs = { inherit inputs; };
           modules = [
             ./hosts/nixosmis/configuration.nix
-            "${inputs.nixpkgs-unstable}/nixos/modules/services/networking/portmaster.nix"
+            # "${inputs.nixpkgs-unstable}/nixos/modules/services/networking/portmaster.nix"
             nixos-hardware.nixosModules.common-cpu-amd
             nixos-hardware.nixosModules.common-gpu-amd
             nixos-hardware.nixosModules.common-pc-ssd
@@ -93,7 +94,7 @@
           specialArgs = { inherit inputs; };
           modules = [
             ./hosts/nixosp14/configuration.nix
-            "${inputs.nixpkgs-unstable}/nixos/modules/services/networking/portmaster.nix"
+            # "${inputs.nixpkgs-unstable}/nixos/modules/services/networking/portmaster.nix"
             nixos-hardware.nixosModules.common-pc-laptop
             nixos-hardware.nixosModules.common-pc-ssd
             nixos-hardware.nixosModules.common-cpu-amd
