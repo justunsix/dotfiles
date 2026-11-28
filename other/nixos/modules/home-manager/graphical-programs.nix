@@ -48,9 +48,5 @@
     vlc
     kdePackages.kdenlive
 
-    # System management
-    ## GPU control centre
-    lact
-
   ];
 }
