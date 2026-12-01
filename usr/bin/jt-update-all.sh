@@ -28,6 +28,7 @@ else
 
   if [ -f "$HOME/.config/home-manager/home.nix" ]; then
     if [ -x "$(command -v home-manager)" ]; then
+      nix-channel --update
       home-manager switch -b backup
     fi
   fi
@@ -158,7 +159,7 @@ fi
 # Update Neovim LazyVim Plugins and Mason installed packages
 if command -v nvim >/dev/null; then
 
-  if [ -f "$HOME/.config/nvim-lazyvim/lazy-lock.json" ] || [ -f "$HOME/AppData/Local/nvim-lazyvim/lazy-lock.json" ]; then
+  if [ -f "$HOME/.config/nvim/lazy-lock.json" ] || [ -f "$HOME/.config/nvim-lazyvim/lazy-lock.json" ] || [ -f "$HOME/AppData/Local/nvim-lazyvim/lazy-lock.json" ]; then
 
     write_host_with_timestamp "Updating Neovim LazyVim plugins and Mason installed packages"
 
