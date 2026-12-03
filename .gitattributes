@@ -1,7 +1,8 @@
 # Make Git normalize .txt files, 
 # ensure .sh and bash files have LF in the working directory
 *           text=auto
-*.txt		text
-*.sh		text eol=lf
-*.lua		text eol=lf
-.bash*		text eol=lf
+*.txt       text
+*.sh        text eol=lf
+*.nu        text eol=lf
+*.lua       text eol=lf
+.bash*      text eol=lf
