@@ -60,11 +60,12 @@
     yazi
     kondo
 
-    ## Git
+    ## Version Control Systems
     lazygit
     worktrunk
-    ### git diff
+    ### diff review
     delta
+    tuicr
 
     # Web
     lynx

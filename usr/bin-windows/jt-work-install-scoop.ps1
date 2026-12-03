@@ -7,8 +7,9 @@ $programsList = @(
   "btop",
   ### git, including bash
   "git",
-  #### git diff
+  #### diff review
   "delta",
+  "tuicr",
   ## Package Management
   "topgrade",
   ## File Management
