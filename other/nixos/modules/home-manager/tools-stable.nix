@@ -32,7 +32,7 @@
     zotero
 
     ## Video upscale
-    video2x
+    ## video2x
 
   ];
 

@@ -10,7 +10,7 @@
     # Linux Game Programs
 
     # General
-    lutris
+    # lutris
 
     # GOG, Epic, Amazon
     heroic
