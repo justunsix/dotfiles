@@ -24,6 +24,9 @@
     # wezterm
     alacritty
 
+    ## Email
+    ## thunderbird
+
     # Files
     fsearch
     peazip

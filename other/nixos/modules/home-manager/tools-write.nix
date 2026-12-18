@@ -15,8 +15,6 @@
 
     # Productivity
     libreoffice
-    ## Email
-    ## thunderbird
 
   ];
 

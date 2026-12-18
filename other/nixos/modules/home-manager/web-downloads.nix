@@ -36,6 +36,7 @@
     #### Other
     ##### Decryption of streams
     python314Packages.pycryptodome
+
     #### Downloader
     aria2
 
