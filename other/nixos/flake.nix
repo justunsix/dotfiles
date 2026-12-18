@@ -113,16 +113,7 @@
           pkgs = nixpkgs-unstable.legacyPackages.x86_64-linux; # replace x86_64-linux with host's architecture
           extraSpecialArgs = {
             inherit inputs;
-            pkgs-stable = import nixpkgs {
-              # Temporary workaround to allow Zotero install
-              config = {
-                allowUnfree = true;
-                permittedInsecurePackages = [
-                  "firefox-esr-140-bin-unwrapped-140.17.0esr"
-                ];
-              };
-              system = "x86_64-linux";
-            };
+            pkgs-stable = nixpkgs.legacyPackages.x86_64-linux;
           };
           modules = [
             # > home-manager configuration <
@@ -134,16 +125,7 @@
           pkgs = nixpkgs-unstable.legacyPackages.x86_64-linux; # replace x86_64-linux with host's architecture
           extraSpecialArgs = {
             inherit inputs;
-            pkgs-stable = import nixpkgs {
-              # Temporary workaround to allow Zotero install
-              config = {
-                allowUnfree = true;
-                permittedInsecurePackages = [
-                  "firefox-esr-140-bin-unwrapped-140.17.0esr"
-                ];
-              };
-              system = "x86_64-linux";
-            };
+            pkgs-stable = nixpkgs.legacyPackages.x86_64-linux;
           };
           modules = [
             # > home-manager configuration <
@@ -168,7 +150,7 @@
           };
           modules = [
             # > home-manager configuration <
-            ./home-manager/home.nix
+            ./home-manager/home-devops.nix
           ];
         };
         "justin@nixosp14" = home-manager.lib.homeManagerConfiguration {
@@ -176,16 +158,7 @@
           pkgs = nixpkgs-unstable.legacyPackages.x86_64-linux; # replace x86_64-linux with host's architecture
           extraSpecialArgs = {
             inherit inputs;
-            pkgs-stable = import nixpkgs {
-              # Temporary workaround to allow Zotero install
-              config = {
-                allowUnfree = true;
-                permittedInsecurePackages = [
-                  "firefox-esr-140-bin-unwrapped-140.17.0esr"
-                ];
-              };
-              system = "x86_64-linux";
-            };
+            pkgs-stable = nixpkgs.legacyPackages.x86_64-linux;
           };
           modules = [
             # > home-manager configuration <
