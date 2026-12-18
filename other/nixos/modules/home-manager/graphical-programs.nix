@@ -23,15 +23,6 @@
     # Terminals
     # wezterm
     alacritty
-    ghostty
-
-    # Editor
-    zed-editor
-
-    # Graphics and Diagrams
-    gimp
-    inkscape
-    # drawio
 
     # Files
     fsearch
@@ -46,7 +37,6 @@
     # Video
     freetube
     vlc
-    kdePackages.kdenlive
 
   ];
 }

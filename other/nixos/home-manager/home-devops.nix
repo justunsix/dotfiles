@@ -20,6 +20,8 @@
     ../modules/home-manager/tools-stable.nix
     ../modules/home-manager/gaming.nix
     ../modules/home-manager/tools-write.nix
+    ../modules/home-manager/graphical-programs-devops.nix
+    ../modules/home-manager/graphical-programs-media.nix
   ];
 
   # home.file = {

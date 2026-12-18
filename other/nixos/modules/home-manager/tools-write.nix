@@ -13,6 +13,11 @@
     ## Library and Bibliography management
     zotero
 
+    # Productivity
+    libreoffice
+    ## Email
+    ## thunderbird
+
   ];
 
 }
