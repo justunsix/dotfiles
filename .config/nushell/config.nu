@@ -198,7 +198,8 @@ def jcopy-pwd [] {
     let cwd = $env.PWD | path expand
 
     match $nu.os-info.name {
-        "windows" => { clip copy $cwd }
+        # https://www.nushell.sh/commands/docs/clip_copy.html
+        "windows" => { $cwd | clip copy }
         "macos"   => { $cwd | pbcopy }
         "linux" | "freebsd"  => { $cwd | xsel --clipboard --input }
         _ => { error make { msg: $"Unsupported OS: ($nu.os-info.name)" } }
