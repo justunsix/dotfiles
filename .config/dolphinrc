@@ -20,3 +20,6 @@ Places Icons Static Size=22
 
 [MainWindow]
 MenuBar=Disabled
+
+[PreviewSettings]
+Plugins=windowsimagethumbnail,directorythumbnail,jpegthumbnail,opendocumentthumbnail,imagethumbnail,exrthumbnail,comicbookthumbnail,kraorathumbnail,audiothumbnail,djvuthumbnail,windowsexethumbnail,cursorthumbnail,appimagethumbnail,ebookthumbnail,svgthumbnail,mltpreview,glycin-jxl,gst-video-thumbnailer,glycin-svg,glycin-heif,gnome-font-viewer,papers,glycin-image-rs,gst-audio-thumbnailer

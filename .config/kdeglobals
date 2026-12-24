@@ -143,6 +143,10 @@ frameContrast=0.2
 [KShortcutsDialog Settings]
 Dialog Size=600,480
 
+[PreviewSettings]
+EnableRemoteFolderThumbnail=false
+MaximumRemoteSize=0
+
 [WM]
 activeBackground=39,44,49
 activeBlend=252,252,252
