@@ -198,7 +198,7 @@ def jcopy-pwd [] {
     let cwd = $env.PWD | path expand
 
     match $nu.os-info.name {
-        "windows" => { $cwd | clip }
+        "windows" => { clip copy $cwd }
         "macos"   => { $cwd | pbcopy }
         "linux" | "freebsd"  => { $cwd | xsel --clipboard --input }
         _ => { error make { msg: $"Unsupported OS: ($nu.os-info.name)" } }
