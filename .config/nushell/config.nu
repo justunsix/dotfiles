@@ -81,7 +81,7 @@ $env.config.color_config = {
 # Process to kill is optional. If not provided
 # select the process(es) to be stopped.
 def fkill [
-    process = "": string   # Process to kill
+    process = ""  # Process to kill
     ] {
     if ($process | is-empty) {
         echo "Kill a process with fkill <process name> or fkill to select a process"
@@ -167,7 +167,7 @@ def jgt [] {
 
 # Stages, commits, and pushes Git changes with a provided commit message or "autocommit message" if no message is provided
 def jgc [
-  message = "auto commit": string   # Commit message
+  message = "auto commit" # Commit message
   ] {
     # Commit with the provided message
     git commit -am $message
@@ -177,7 +177,7 @@ def jgc [
 
 # Search for string in files and open in editor
 def fgrep [
-    stringToSearch = 'todo': string # Search term
+    stringToSearch = 'todo' # Search term
     --ext: string = "*", # Search on files with these extensions
     --vim, # If it should open in neovim
 ] {
