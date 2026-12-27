@@ -22,4 +22,4 @@ Places Icons Static Size=22
 MenuBar=Disabled
 
 [PreviewSettings]
-Plugins=windowsimagethumbnail,directorythumbnail,jpegthumbnail,opendocumentthumbnail,imagethumbnail,exrthumbnail,comicbookthumbnail,kraorathumbnail,audiothumbnail,djvuthumbnail,windowsexethumbnail,cursorthumbnail,appimagethumbnail,ebookthumbnail,svgthumbnail,mltpreview,glycin-jxl,gst-video-thumbnailer,glycin-svg,glycin-heif,gnome-font-viewer,papers,glycin-image-rs,gst-audio-thumbnailer
+Plugins=glycin-image-rs,appimagethumbnail,audiothumbnail,glycin-heif,papers,comicbookthumbnail,cursorthumbnail,djvuthumbnail,ebookthumbnail,exrthumbnail,directorythumbnail,imagethumbnail,jpegthumbnail,glycin-jxl,kraorathumbnail,windowsexethumbnail,windowsimagethumbnail,mltpreview,gst-video-thumbnailer,opendocumentthumbnail,gst-audio-thumbnailer,glycin-svg,svgthumbnail,gnome-font-viewer
