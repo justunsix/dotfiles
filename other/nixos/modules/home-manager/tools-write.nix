@@ -11,7 +11,7 @@
 
     # Information Management
     ## Library and Bibliography management
-    zotero
+    # zotero
 
     # Productivity
     libreoffice
